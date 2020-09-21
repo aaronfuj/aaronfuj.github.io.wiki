@@ -1,5 +1,7 @@
-## Getting Started
+## Branches
+The production code ready for automatic GitHub Pages usage can be found in the `master` branch, while the source code is in the `gatsby` branch.
 
+## Getting Started
 1. Install Gatsby CLI
 
 `npm install -g gatsby-cli`
